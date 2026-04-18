@@ -1,0 +1,14 @@
+/.vs
+/Backup
+/Backup1
+/Content
+/DerivedDataCache
+/Intermediate
+/Saved
+/Server
+/etc
+/.conda
+/.vscode
+/Plugins/SocketIOClient/Intermediate
+/Plugins/UDP-Unreal/Content
+/Plugins/UDP-Unreal/Intermediate
